@@ -1,2 +1,2 @@
 Welcome to the Gym wiki!
-The goal of this github is so collect data - I still need to figure more about how github works. I want to create a place with all of the data / images of functional gym trainers like these ones https://garagegymproducts.com/best-functional-trainers-home-gym/
+The goal of this github is so collect data - I still need to figure more about how github works. I want to create a place with all of the data / images of functional gym trainers like these ones [Best Functional Gym Trainers](https://garagegymproducts.com/best-functional-trainers-home-gym/)
